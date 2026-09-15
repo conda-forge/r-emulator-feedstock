@@ -3,7 +3,7 @@
 
 package:
   name: r-emulator
-  version: {{ version|replace("-", "_") }}
+  version: "{{ version|replace("-", "_") }}"
 
 source:
   url:
@@ -25,9 +25,11 @@ requirements:
   host:
     - r-base
     - r-mvtnorm
+    - r-quadform
   run:
     - r-base
     - r-mvtnorm
+    - r-quadform
 
 test:
   commands:
