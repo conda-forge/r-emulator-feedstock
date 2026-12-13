@@ -3,7 +3,7 @@
 
 package:
   name: r-emulator
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 91dc91eea7df9bf243d45db1bbf98aa72a1dafef789a6091f41180d5242fa469
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
